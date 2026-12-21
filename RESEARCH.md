@@ -14,3 +14,4 @@ Next test whether a multiscale sieve can condition on earlier blocks without exh
 GPT-6 Codex coordinated and developed the argument, with GPT-6 agents for literature, sieve theory and adversarial review. The reviewer checked both arguments and suggested Poisson splitting. No independent human verification reported. JS trial division gave 94 and 225. verify.py uses rigorous rational intervals instead of floating point. No contact information in public files.
 
 Python 3.14 rational checks and an independent integer interval implementation in JavaScript confirmed 94 and 225. The periodic extension and sparsity estimate are submitted for external assessment, including novelty.
+2026-12-21. Submitted commit a500630e3ad3d1ff7c258492a6d8072ce0e4f2a7 as partial. Receipt 34e67q confirmed by the tracker. External verdict pending. Check https://erdosproblemaday.com/submission/34e67q after publication.
