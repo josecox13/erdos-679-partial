@@ -40,7 +40,7 @@ c→1+. Beyond that, primorials alone cannot reach the threshold.
 
 Let T(c) be the set of t≥3 with t≥c g(P_t), let t*=max T(c) and
 let Y(c) solve c g(Y)=t*. Run python barrier.py (mpmath intervals,
-primes up to 4·10^6, Dusart's explicit bounds on π and θ beyond).
+primes up to 4·10^6, Dusart's 1999 explicit bounds on π and θ beyond).
 
     c=1.2:  t*=192,    log10 P_t* = 488.0663,  log10 Y = 488.1186
     c=1.1:  t*=17982,  log10 P_t* = 86639.3836, log10 Y = 86639.4213

@@ -2,7 +2,7 @@
 
 T(c) = {t >= 3 : t >= c*g(P_t)}, t* = max T(c), Y(c) = g^{-1}(t*/c).
 Checked here with interval arithmetic for primes p_t <= 4e6; for larger p_t,
-explicit prime bounds (Dusart) give t < c*g(P_t), so T(c) is complete.
+explicit prime bounds (Dusart 1999) give t < c*g(P_t), so T(c) is complete.
 
 Consequences (see README, "Sharpness for congruence arguments"):
   * every k >= 16 with omega(k) >= c*g(k) satisfies k <= Y(c);
@@ -24,6 +24,8 @@ def tail_ok(c, x0=3594641):
     # |theta(p) - p| <= 0.2 p/L^2 for p >= 3594641 (Dusart).  Then
     # t/g(P_t) = pi log(theta)/theta <= (1+1/L+2.51/L^2)(1+0.2/L^3)/(1-0.2/L^2)
     # (using log theta <= L + 0.2/L^2), decreasing in L.
+    # Both bounds: P. Dusart, Math. Comp. 68 (1999); see also
+    # arXiv:2002.11068 (table) and arXiv:math/0509095.
     L = iv.log(x0)
     r = (1 + 1/L + 2.51/L**2) * (1 + iv.mpf(0.2)/L**3) / (1 - iv.mpf(0.2)/L**2)
     return r.b < c
