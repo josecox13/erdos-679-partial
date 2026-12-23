@@ -129,3 +129,17 @@ exp(μ)(eμ/d)^d≤exp(−mR) eventually.
 Finally m=(log X) exp(−(1/2+o(1))R). Substitution into the four bounds
 and absorption of constants into δ proves the claim. The upper bound
 still tends to infinity, leaving the existence question open.
+
+### Remark: Lau's hypothesis holds almost everywhere
+
+Lau (arXiv 2604.15042, §7) derives a negative answer for small ε from a
+short-interval hypothesis: every interval (x−(log x)^d, x] with x large
+meets A={m : ω(m)≥C_0 log₂m/log₃m}, for some C_0>d≥1. The proof above
+gives this for almost every x. If n in (X,2X] is not counted there, some
+label k in [H/2,H] receives more than R hits, so m=n−k lies in
+(n−log n, n) and ω(m)>R=(c+o(1)) log₂m/log₃m. Hence for every fixed
+C_0 and d=1, the n in (X,2X] for which (n−log n, n) misses A number
+at most X exp(−(log X)^{1−o(1)}). The window can even be shortened to
+length (log X)^{1−o(1)}. Upgrading "almost every" to "every" is
+exactly the missing step, and the barrier above shows that congruence
+arguments cannot supply it.
