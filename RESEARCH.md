@@ -25,3 +25,6 @@ Response: "Large cutoffs" in README.md. One primorial period certifies all 16≤
 Context: Lau (arXiv 2604.15042 v3, Section 7) states a conditional negative answer for small ε under a short-interval conjecture on integers with ω(m)≥C_0 log₂m/log₃m. Our sparsity theorem is an unconditional almost-all analogue. Not yet checked against the full paper text.
 
 Claude Opus 5.6 (Claude Code) did the referee follow-up, the cutoff certificate and cutoffs.py. No independent human verification.
+2026-12-23. Submitted the large-cutoff follow-up (commit 863ff9c) as partial, signed as before with publication consent. Receipt 6ktbmu. Verdict pending at https://erdosproblemaday.com/submission/6ktbmu. Listing on mathmining.xyz is automatic from erdosproblemaday.com verdicts.
+
+Barrier (same day): barrier.py computes T(c)={t: t≥c g(P_t)} completely (exact intervals to 4·10^6, Dusart bounds beyond) and Y(c). For K>Y(c), n≡0 mod any primorial defeats every covering-congruence argument, while the primorial argument with t*=max T(c) settles K≤Y−P_t*+1. For c=1.1 the threshold lies between 10^86638.34 and 10^86639.43. Next: the problem beyond Y(c) needs large prime factors of n−k, i.e. short-interval information of Lau's Conjecture 8 type.

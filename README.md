@@ -36,6 +36,35 @@ theorem, so the condition holds up to log p_t=1/(c−1)+O(1). The range
 of certified cutoffs is K≤K_0(c) with log log K_0(c)=1/(c−1)+O(1) as
 c→1+. Beyond that, primorials alone cannot reach the threshold.
 
+## Sharpness for congruence arguments
+
+Let T(c) be the set of t≥3 with t≥c g(P_t), let t*=max T(c) and
+let Y(c) solve c g(Y)=t*. Run python barrier.py (mpmath intervals,
+primes up to 4·10^6, Dusart's explicit bounds on π and θ beyond).
+
+    c=1.2:  t*=192,    log10 P_t* = 488.0663,  log10 Y = 488.1186
+    c=1.1:  t*=17982,  log10 P_t* = 86639.3836, log10 Y = 86639.4213
+
+(a) If 16≤K and K+P_t*−1≤Y, every admissible n is below K+P_t*.
+This is the argument above with t=t*. It covers K up to 10^487.17
+for c=1.2 and up to 10^86638.34 for c=1.1, improving the previous
+section.
+
+(b) If K>Y then ω(k)<c g(k) for every k≥K. Indeed, if ω(k)=t≥c g(k),
+then k≥P_t gives t≥c g(P_t), so t∈T(c) and c g(k)≤t*, hence k≤Y.
+For t≤2 the inequality t≥c g(16)>2 already fails. Consequently, for
+every finite set S of primes and every n≡0 mod ∏S,
+
+    #{p∈S : p | n−k} = #{p∈S : p | k} ≤ ω(k) < c g(k)   (all k≥K).
+
+So no covering-congruence argument can prove finiteness for K>Y. Any
+such proof must use prime factors of n−k outside every fixed finite
+set, in particular primes above y whenever P(y) divides n.
+
+So the limit of congruence methods lies in the window (Y−P_t*, Y],
+whose endpoints differ by a factor below 13 for both values of c.
+The same reasoning gives log log Y(c)=1/(c−1)+O(1) in general.
+
 ## All fixed cutoffs
 
 Let X tend to infinity through integers, L=log log X and R=cL/log L.
