@@ -143,3 +143,12 @@ at most X exp(−(log X)^{1−o(1)}). The window can even be shortened to
 length (log X)^{1−o(1)}. Upgrading "almost every" to "every" is
 exactly the missing step, and the barrier above shows that congruence
 arguments cannot supply it.
+
+### Remark: the Ω condition gives no local help
+
+Erdős's formulation (Lau's Conjecture 4) asks for n with both
+ω(n−k)≤(1+ε)g(k) and Ω(n−k)≤(1+ε)log k/log 2 for all k_0≤k<n.
+A refutation may use either inequality. All results above use only ω.
+For Ω the congruence barrier holds for every cutoff. If n is divisible
+by p^J for each p in a finite set S and k<2^J, then the S-part of n−k
+has v_p(n−k)=v_p(k) for p in S, so Ω_S(n−k)=Ω_S(k)≤log k/log 2.
