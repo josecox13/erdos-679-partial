@@ -18,6 +18,24 @@ and n−k<210. Run python verify.py for rational interval checks and
 the count of 94 admissible n up to 225 from the earlier finite scan.
 The periodic argument removes the upper endpoint of that scan.
 
+## Large cutoffs
+
+Let P_t be the product of the first t primes. If t>c g(2P_t), then for
+every integer K with 16≤K≤P_t every admissible n is below K+P_t.
+Indeed for n≥K+P_t put k=K+((n−K) mod P_t). Then K≤k<K+P_t≤n,
+P_t divides n−k>0, so ω(n−k)≥t>c g(2P_t)>c g(k), since g increases
+above exp(e). Run python cutoffs.py (mpmath intervals) for
+
+    c=1.2,  t=189,    P_t > 10^478
+    c=1.1,  t=17977,  P_t > 10^86612
+    c=1.05, t=283146, P_t > 10^1736020   (python cutoffs.py --long)
+
+So for c=1.1 an infinite admissible family needs K>10^86612.
+In general t/g(2P_t)=1+1/log p_t+O(1/log² p_t) by the prime number
+theorem, so the condition holds up to log p_t=1/(c−1)+O(1). The range
+of certified cutoffs is K≤K_0(c) with log log K_0(c)=1/(c−1)+O(1) as
+c→1+. Beyond that, primorials alone cannot reach the threshold.
+
 ## All fixed cutoffs
 
 Let X tend to infinity through integers, L=log log X and R=cL/log L.
